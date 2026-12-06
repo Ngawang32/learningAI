@@ -1,0 +1,174 @@
+
+/* Global styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #101318;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    border-bottom: 1px solid #30343b;
+}
+
+header h1 {
+    font-size: 24px;
+}
+
+header button {
+    background: transparent;
+    color: white;
+    border: 1px solid #505660;
+}
+
+/* Main content */
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px 24px;
+}
+
+/* Hero section */
+.hero {
+    margin-bottom: 40px;
+}
+
+.hero h1 {
+    font-size: clamp(30px, 5vw, 48px);
+    margin-bottom: 10px;
+}
+
+.hero p {
+    color: #9ca3af;
+    font-size: 18px;
+}
+
+/* Featured module */
+.module {
+    background: linear-gradient(135deg, #24334c, #172236);
+    padding: 40px;
+    border-radius: 16px;
+    margin-bottom: 40px;
+}
+
+.module span {
+    color: #93c5fd;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.module h2 {
+    font-size: 32px;
+    margin: 12px 0;
+}
+
+.module p {
+    color: #d1d5db;
+    margin-bottom: 24px;
+}
+
+/* Buttons */
+button {
+    background-color: white;
+    color: #111827;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+button:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 4px;
+}
+
+/* Topic section */
+.topics h2 {
+    margin-bottom: 20px;
+}
+
+.topic-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.topic-card {
+    padding: 25px;
+    min-height: 180px;
+    border-radius: 12px;
+    display: flex;
+    align-items: flex-end;
+    transition: transform 0.2s;
+}
+
+.topic-card:hover {
+    transform: translateY(-4px);
+}
+
+.fundamentals {
+    background-color: #253349;
+}
+
+.ai-tools {
+    background-color: #253e39;
+}
+
+.build {
+    background-color: #3f304d;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+    header {
+        padding: 16px;
+    }
+
+    header h1 {
+        font-size: 20px;
+    }
+
+    header button {
+        padding: 8px 12px;
+        font-size: 13px;
+    }
+
+    main {
+        padding: 24px 16px;
+    }
+
+    .topic-container {
+        grid-template-columns: 1fr;
+    }
+
+    .module {
+        padding: 24px;
+    }
+
+    .module h2 {
+        font-size: 26px;
+    }
+
+    .topic-card {
+        min-height: 120px;
+    }
+}
