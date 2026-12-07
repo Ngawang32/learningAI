@@ -1,0 +1,286 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Episode 01 | AI Academy</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <header>
+        <h1>AI Academy</h1>
+        <button onclick="window.location.href='../index.html'">
+            Home
+        </button>
+    </header>
+
+    <main class="lesson-container">
+
+        <div class="episode-info">
+            <span>EPISODE 01 · THE AI REVOLUTION</span>
+            <span id="page-counter">1 / 5</span>
+        </div>
+
+        <div class="progress-track">
+            <div id="progress-bar"></div>
+        </div>
+
+        <!-- PAGE 1 -->
+
+        <section class="lesson-page active">
+
+            <img class="lesson-banner"
+                src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1000"
+                alt="Computer servers in a data center">
+
+            <h1>Why is the world racing to build AI?</h1>
+
+            <p>
+                Governments, technology companies and investors
+                are pouring enormous resources into artificial
+                intelligence.
+            </p>
+
+            <p>
+                But what makes AI fundamentally different from
+                the computers we have been using for decades?
+            </p>
+
+            <p>
+                To understand that, we need to go back to
+                something surprisingly simple.
+            </p>
+
+        </section>
+
+        <!-- PAGE 2 -->
+
+        <section class="lesson-page">
+
+            <h1>Imagine hiring two assistants.</h1>
+
+            <div class="assistant-card">
+                <div class="large-emoji">🤖</div>
+                <div>
+                    <h2>Assistant A</h2>
+                    <p>
+                        Follows the exact instructions you provide.
+                        Unfamiliar situations may require new rules.
+                    </p>
+                </div>
+            </div>
+
+            <div class="assistant-card">
+                <div class="large-emoji">🧠</div>
+                <div>
+                    <h2>Assistant B</h2>
+                    <p>
+                        Learns patterns from examples and applies
+                        those patterns to new situations.
+                    </p>
+                </div>
+            </div>
+
+            <h3>
+                Which assistant would you choose to identify
+                thousands of different pictures of dogs?
+            </h3>
+
+            <div class="answer-options">
+                <button class="answer-button"
+                    onclick="checkAnswer(1, false, this)">
+                    Assistant A
+                </button>
+
+                <button class="answer-button"
+                    onclick="checkAnswer(1, true, this)">
+                    Assistant B
+                </button>
+            </div>
+
+            <div id="feedback-1" class="feedback"
+                aria-live="polite"></div>
+
+        </section>
+
+        <!-- PAGE 3 -->
+
+        <section class="lesson-page">
+
+            <h1>Can a machine recognize a dog?</h1>
+
+            <p>
+                Imagine showing a machine thousands of
+                labeled pictures.
+            </p>
+
+            <div class="animal-grid">
+
+                <div class="animal-card">
+                    <img src="https://images.unsplash.com/photo-1633722715463-d30f4f325e24?w=400"
+                         alt="Dog">
+                    <span>Dog</span>
+                </div>
+
+                <div class="animal-card">
+                    <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=400"
+                         alt="Dog">
+                    <span>Dog</span>
+                </div>
+
+                <div class="animal-card">
+                    <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?w=400"
+                         alt="Dog">
+                    <span>Dog</span>
+                </div>
+
+                <div class="animal-card">
+                    <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=400"
+                         alt="Cat">
+                    <span>Not a dog</span>
+                </div>
+
+                <div class="animal-card">
+                    <img src="https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?w=400"
+                         alt="Horse">
+                    <span>Not a dog</span>
+                </div>
+
+                <div class="animal-card">
+                    <img src="https://images.unsplash.com/photo-1535241749838-299277b6305f?w=400"
+                         alt="Rabbit">
+                    <span>Not a dog</span>
+                </div>
+
+            </div>
+
+            <p>
+                During training, a machine learning model
+                adjusts its internal settings to become better
+                at distinguishing dogs from other animals.
+            </p>
+
+            <div class="concept-box">
+                <span>NEW CONCEPT</span>
+                <h2>Machine Learning</h2>
+                <p>
+                    Learning useful patterns from data rather
+                    than relying entirely on manually written rules.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- PAGE 4 -->
+
+        <section class="lesson-page">
+
+            <h1>Now test what you have learned.</h1>
+
+            <p>
+                Here is a picture you haven't seen in the
+                previous examples.
+            </p>
+
+            <img class="lesson-banner"
+                src="https://images.unsplash.com/photo-1605568427561-40dd23c2acea?w=1000"
+                alt="A new animal to identify">
+
+            <div class="answer-options">
+
+                <button class="answer-button"
+                    onclick="checkAnswer(2, true, this)">
+                    Dog
+                </button>
+
+                <button class="answer-button"
+                    onclick="checkAnswer(2, false, this)">
+                    Not a dog
+                </button>
+
+            </div>
+
+            <div id="feedback-2" class="feedback"
+                aria-live="polite"></div>
+
+        </section>
+
+        <!-- PAGE 5 -->
+
+        <section class="lesson-page">
+
+            <h1>What if we applied this idea to more than pictures?</h1>
+
+            <div class="possibilities-grid">
+
+                <div class="possibility-card">
+                    <span>💻</span>
+                    <h2>Software</h2>
+                    <p>Learn patterns in computer code.</p>
+                </div>
+
+                <div class="possibility-card">
+                    <span>📚</span>
+                    <h2>Language</h2>
+                    <p>Learn patterns in human communication.</p>
+                </div>
+
+                <div class="possibility-card">
+                    <span>🧬</span>
+                    <h2>Science</h2>
+                    <p>Learn patterns in biological structures.</p>
+                </div>
+
+                <div class="possibility-card">
+                    <span>🤖</span>
+                    <h2>Robotics</h2>
+                    <p>Learn patterns in movements and actions.</p>
+                </div>
+
+            </div>
+
+            <p>
+                Learning useful patterns from data is one
+                of the foundations of modern AI.
+            </p>
+
+            <p>
+                But learning increasingly complex patterns
+                can require enormous amounts of computation.
+            </p>
+
+            <div class="next-episode">
+                <span>COMING UP NEXT · EPISODE 02</span>
+                <h2>Why does Nvidia matter so much?</h2>
+                <p>
+                    Discover the hardware behind the
+                    AI revolution.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- NAVIGATION -->
+
+        <div class="lesson-navigation">
+
+            <button id="back-button"
+                onclick="previousPage()">
+                ← Back
+            </button>
+
+            <button id="next-button"
+                onclick="nextPage()">
+                Continue →
+            </button>
+
+        </div>
+
+    </main>
+
+    <script src="../script.js"></script>
+
+</body>
+</html>
